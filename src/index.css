@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tg-dark: #0b0c10;
+  --color-tg-surface: #1f2833;
+  --color-tg-cyan: #66fcf1;
+  --color-tg-cyan-dark: #45a29e;
+  --color-tg-gold: #d4af37;
+  --color-tg-text: #c5c6c7;
+}
+
+/* Color de acento dinámico — cambiado por AccentContext */
+:root {
+  --accent: #66fcf1;
+  --accent-dim: #66fcf122;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-tg-dark);
+    color: var(--color-tg-text);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--color-tg-dark); }
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.08);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+  opacity: 0.4;
+}
